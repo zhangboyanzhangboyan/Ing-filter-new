@@ -2,6 +2,8 @@
 
 由于原插件过期无法使用，故在原插件基础上做修改，完成博客圆闪存评论过滤功能
 
+原插件开源地址`https://github.com/lovemoqing/IngFilter`
+
 以下是原插件内容
 [闪存过滤器使用教程](https://www.cnblogs.com/sunshine-wy/p/11133987.html "默卿的博客")
 
